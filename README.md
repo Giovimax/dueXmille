@@ -2,6 +2,8 @@
 
 Data processing and analysis pipeline for the Italian "Due per mille" regional allocations by political party (2015-2025).
 
+The source of the data can be accessed here: https://www1.finanze.gov.it/finanze/2xmille/public/index.php?tree=2025AADUEXM0201
+
 ## What this repository contains
 
 - Raw yearly source CSVs in input_files/
