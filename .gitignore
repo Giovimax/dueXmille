@@ -23,6 +23,9 @@ Thumbs.db
 *.swo
 *~
 
+# LibreOffice temporary lock files
+.~lock.*#
+
 # Local environment files
 .env
 .env.*
