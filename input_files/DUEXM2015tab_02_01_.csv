@@ -1,0 +1,31 @@
+﻿Analisi statistiche - Due per mille
+Ripartizione regionale delle scelte per partito politico
+Dichiarazioni 2015 - redditi 2014
+
+
+Regioni;Centro Democratico;Die Freiheitlichen;Fratelli d'Italia Alleanza Nazionale;Lega Nord per l'Indipendenza della Padania;Movimento Associativo Italiani all'Estero - MAIE;Movimento Politico Forza Italia;Movimento Stella Alpina;Nuovo Centro Destra;PATT - Partito Autonomista Trentino Tirolese;Partito della Rifondazione Comunista - Sinistra Europea;Partito Democratico;Partito Liberale Italiano;Partito Socialista Italiano;Popolari per l'Italia;Scelta Civica;Sinistra Ecologia Liberta';SVP - Sudtiroler Volkspartei;Union Valdotaine;Unione per il Trentino;
+Piemonte;1.480;99;3.295;12.760;356;3.335;606;778;92;5.746;47.391;229;592;130;798;10.299;282;582;367;
+Valle d'Aosta;30;***;61;340;***;***;407;20;***;116;1.118;***;48;***;36;211;***;1.476;***;
+Lombardia;2.756;242;7.344;52.941;811;10.721;751;3.633;302;8.788;114.787;427;2.087;496;1.907;18.743;721;507;968;
+Liguria;331;37;1.029;3.564;157;1.739;183;259;29;1.671;18.279;84;294;47;187;3.333;134;172;151;
+Trentino Alto Adige (P.A. Trento);70;66;241;1.593;36;238;51;79;1.557;326;4.449;***;52;16;90;661;90;19;828;
+Trentino Alto Adige (P.A. Bolzano);63;1.487;164;473;29;137;22;41;31;178;1.597;10;56;***;128;808;8.484;13;23;
+Venero;1.662;146;3.654;30.599;436;3.548;363;1.004;188;2.994;44.792;179;704;145;870;7.262;485;137;555;
+Friuli Venezia Giulia;550;59;1.950;5.316;157;1.186;146;371;50;1.174;11.110;90;204;42;213;2.286;328;55;138;
+Emilia Romagna;1.227;118;2.835;11.672;343;3.083;388;1.008;144;4.382;87.440;206;931;228;655;8.595;427;190;457;
+Toscana;1.058;63;2.639;5.184;219;2.554;249;581;72;4.714;64.129;107;1.081;100;375;8.806;329;108;242;
+Umbria;210;17;799;1.049;47;636;31;207;11;833;10.979;20;323;22;92;1.245;32;***;37;
+Marche;376;17;1.346;2.189;85;1.072;80;313;36;983;16.177;38;271;67;169;2.186;61;83;73;
+Lazio;1.519;209;10.226;5.130;554;5.729;430;1.469;144;5.544;47.662;258;1.176;217;756;12.878;446;281;585;
+Abruzzo;191;20;899;1.237;50;1.074;22;185;***;612;5.261;32;164;18;98;1.658;45;22;37;
+Molise;75;***;320;91;***;154;***;53;***;109;***;***;62;11;19;306;***;***;***;
+Campania;2.214;68;7.830;825;346;11.081;169;1.548;34;2.871;40.500;129;2.128;323;749;5.626;62;125;130;
+Puglia;1.622;42;3.539;725;115;4.698;391;1.609;39;1.467;24.123;208;2.298;416;661;5.657;49;27;57;
+Basilicata;259;***;367;106;43;348;***;125;***;272;5.187;17;167;128;104;1.120;***;135;***;
+Calabria;986;21;2.009;440;49;2.417;297;700;31;1.064;15.413;29;3.551;53;336;1.393;15;19;50;
+Sicilia;2.415;207;4.360;1.803;294;5.501;595;2.425;44;1.641;23.239;484;1.664;159;719;4.665;112;55;140;
+Sardegna;864;17;1.455;904;277;1.470;58;356;181;1.079;11.644;46;404;27;267;3.253;73;63;89;
+Non residenti;;;;;;***;;;;;***;;;;;;;;;
+TOTALE;19.958;2.949;56.362;138.941;4.429;60.778;5.263;16.764;3.014;46.564;596.290;2.608;18.257;2.650;9.229;100.991;12.196;4.083;4.962;
+
+La metodologia utilizzata per oscurare i dati sensibili del due per mille considera come critici i valori inferiori alle 10 unita' e, nel caso di presenza di una sola modalita' critica, prevede l'oscuramento anche dell'ulteriore occorrenza con valore meno elevato.

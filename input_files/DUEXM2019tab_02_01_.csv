@@ -1,0 +1,31 @@
+﻿Analisi statistiche - Due per mille
+Ripartizione regionale delle scelte per partito politico
+Dichiarazioni 2019 - redditi 2018
+
+
+Regioni;Scelte valide;Numero totale contribuenti;Alternativa Popolare;Articolo 1 Movimento Democratico e Progressista;Centro Democratico;Federazione dei Verdi;Fratelli d'Italia - Alleanza Nazionale;IDEA - Identita' e Azione;Lega Nord per l'Indipendenza della Padania;Lega per Salvini Premier;Movimento Associativo Italiani all'Estero;Movimento La Puglia in piu';Movimento Politico Forza Italia;Partito Autonomista Trentino Tirolese;Partito della Rifondazione Comunista;Partito Democratico;Partito Socialista Italiano;Piu' Europa;Possibile;Sinistra Italiana;Sudtiroler Volkspartei;Union Valdotaine;Unione per il Trentino;Unione Sudamericana Emigrati Italiani;
+Piemonte;118.985;3.195.130;230;2.328;1.160;4.954;5.582;114;5.542;26.532;582;542;2.447;111;5.953;49.745;626;5.899;961;3.898;343;543;280;613;
+Valle d'Aosta;3.850;97.778;***;32;19;157;113;0;206;734;***;14;36;***;129;894;14;112;20;77;22;1.219;11;23;
+Lombardia;316.657;7.275.481;793;3.901;2.301;13.436;13.405;259;23.696;84.721;1.125;1.229;8.512;365;10.694;123.327;2.263;12.855;2.561;7.680;948;465;919;1.202;
+Liguria;38.515;1.181.696;80;628;303;1.855;1.775;28;1.177;7.439;154;92;1.407;56;1.742;17.750;296;1.442;397;1.384;121;119;119;151;
+Trentino Alto Adige;33.612;860.421;34;171;116;2.148;746;24;911;4.904;83;63;294;1.484;623;7.049;118;971;155;449;12.220;30;924;95;
+Veneto;144.231;3.633.467;266;1.824;1.075;7.233;6.675;110;20.706;39.746;579;350;2.404;201;3.558;47.293;804;5.676;971;3.013;560;124;445;618;
+Friuli Venezia Giulia;37.036;933.723;68;518;330;1.905;3.363;34;2.039;10.627;224;112;860;78;1.399;11.761;211;1.616;246;856;397;69;128;195;
+Emilia Romagna;149.759;3.401.115;209;3.160;911;5.951;4.782;149;4.487;24.459;427;493;2.202;142;4.729;86.240;1.007;4.516;1.203;3.346;414;119;363;450;
+Toscana;105.058;2.749.561;165;1.482;841;3.961;4.125;68;1.612;14.015;274;197;1.595;85;5.251;60.893;1.059;3.253;898;4.448;255;101;171;309;
+Umbria;18.729;629.784;37;396;150;588;1.218;11;387;3.507;62;47;398;20;861;9.236;310;543;113;677;33;20;43;72;
+Marche;26.063;1.125.448;69;511;221;1.104;1.583;29;481;5.393;116;98;631;25;989;12.124;322;818;355;835;80;99;70;110;
+Lazio;137.180;3.901.905;362;2.367;1.362;6.573;14.407;160;1.167;24.477;769;615;3.016;125;6.205;57.913;1.020;6.962;1.410;6.289;405;242;547;787;
+Abruzzo;13.983;911.491;28;337;126;724;1.594;26;137;3.169;65;47;485;12;786;4.872;229;509;116;541;41;15;32;92;
+Molise;2.798;211.641;***;42;86;151;255;11;21;434;***;21;133;***;109;1.222;44;69;26;108;***;***;***;25;
+Campania;66.549;3.196.847;256;1.662;1.387;3.513;11.194;137;215;6.126;632;174;3.950;73;2.894;26.378;2.137;1.850;553;2.840;92;72;77;337;
+Puglia;42.749;2.577.717;181;1.076;550;1.766;5.310;781;186;4.682;125;3.276;2.740;17;2.023;15.420;1.024;1.363;247;1.723;58;22;37;142;
+Basilicata;7.414;379.112;***;452;70;210;1.391;71;22;637;26;37;162;***;306;3.191;202;147;111;310;***;***;***;40;
+Calabria;21.596;1.178.746;61;460;389;597;5.929;43;137;2.300;91;51;1.100;***;957;7.371;693;411;141;592;26;***;25;203;
+Sicilia;44.460;2.859.620;102;867;809;1.874;7.784;29;266;5.955;241;62;2.417;17;1.556;17.610;782;1.240;324;2.121;60;37;58;249;
+Sardegna;28.861;1.067.426;57;845;871;1.094;2.584;19;294;4.655;331;33;673;25;1.297;12.397;326;991;424;1.449;93;51;54;298;
+Non indicata;0;4.742;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;
+TOTALE;1.358.085;41.372.851;3.022;23.059;13.077;59.794;93.815;2.103;63.689;274.512;5.934;7.553;35.462;2.851;52.061;572.686;13.487;51.243;11.232;42.636;16.178;3.364;4.316;6.011;
+
+La metodologia utilizzata per oscurare i dati sensibili del due per mille considera come critici i valori inferiori alle 10 unita' e, nel caso di presenza di una sola modalita' critica, prevede l'oscuramento anche dell'ulteriore occorrenza con valore meno elevato, questo ulteriore oscuramento viene applicato prima per colonna e poi, ove necessario, per riga.
+		
